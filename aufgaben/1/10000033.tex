@@ -46,7 +46,7 @@ und den {\em Kommutator} $[A,B]=AB-BA$ gilt, also
 \item
 Rechnen Sie ausserdem nach:
 Definiert man das Skalarprodukt von zwei Matrizen $A$ und $B$ als
-$\operatorname{Spur}(\transpose{A}B)$
+$\operatorname{tr}(\transpose{A}B)$
 (für Vektoren ist dies bis auf die Spur die Definition des Skalarproduktes),
 dann sind $E_1$, $E_2$
 und $E_3$ bezüglich dieses Skalarproduktes orthonormiert.
@@ -120,17 +120,17 @@ dass die Matrizen alle antisymmetrisch sind, dass also $\transpose{E_i}=-E_i$ is
 Die gemischten Produkte $E_iE_j$ haben wir oben alle ausgerechnet, und
 man kann ablesen, dass auf der Diagonalen nur Nullen stehen. Also gilt
 \[
-\operatorname{Spur}\transpose{E_i}E_j
+\operatorname{tr}\transpose{E_i}E_j
 =
--\operatorname{Spur}E_iE_j=0
+-\operatorname{tr}E_iE_j=0
 \qquad
 \text{für $i\ne j$}.
 \]
 Für $i=j$ rechnen wir
 \begin{align*}
-\operatorname{Spur}\transpose{E_1}E_1
-&=-\operatorname{Spur}E_1^2
-=-\operatorname{Spur}\frac14\begin{pmatrix}
+\operatorname{tr}\transpose{E_1}E_1
+&=-\operatorname{tr}E_1^2
+=-\operatorname{tr}\frac14\begin{pmatrix}
 -1& 0& 0& 0\\
  0&-1& 0& 0\\
  0& 0&-1& 0\\
@@ -138,9 +138,9 @@ Für $i=j$ rechnen wir
 \end{pmatrix}
 =1,
 \\
-\operatorname{Spur}\transpose{E_2}E_2
-&=-\operatorname{Spur}E_2^2
-=-\operatorname{Spur}\frac14\begin{pmatrix}
+\operatorname{tr}\transpose{E_2}E_2
+&=-\operatorname{tr}E_2^2
+=-\operatorname{tr}\frac14\begin{pmatrix}
 -1& 0& 0& 0\\
  0&-1& 0& 0\\
  0& 0&-1& 0\\
@@ -148,9 +148,9 @@ Für $i=j$ rechnen wir
 \end{pmatrix}
 =1,
 \\
-\operatorname{Spur}\transpose{E_3}E_3
-&=-\operatorname{Spur}E_3^2
-=-\operatorname{Spur}\frac14\begin{pmatrix}
+\operatorname{tr}\transpose{E_3}E_3
+&=-\operatorname{tr}E_3^2
+=-\operatorname{tr}\frac14\begin{pmatrix}
 -1& 0& 0& 0\\
  0&-1& 0& 0\\
  0& 0&-1& 0\\
@@ -170,7 +170,7 @@ also auch in einer Basis bestehend aus $E_1$, $E_2$ und $E_3$ machen.
 Diese Matrizen sind eine reelle Variante der sogenannten
 Pauli-Matrizen,
 die in der Quantenmechanik eine bedeutende Rolle spielen.
-Das Skalarprodukt der Matrizen $\operatorname{Spur}\transpose{A}B$ ist übrigens
+Das Skalarprodukt der Matrizen $\operatorname{tr}\transpose{A}B$ ist übrigens
 genau das Skalarprodukt der Vektoren. Nimmt man für $A$ und $B$
 $n$-dimensionale Spaltenvektoren, dann ist $\transpose{A}B$ eine $1\times 1$-Matrix,
 und die Spur davon ist genau das übliche Skalarprodukt von Spaltenvektoren.
@@ -182,9 +182,9 @@ und die Spur davon ist genau das übliche Skalarprodukt von Spaltenvektoren.
 Berechnung der Kommutatoren in $[E_i,E_j]$ mit $i\ne j$ (die Fälle
 $i=j$ sind trivial) ({\bf K}) je 1 Punkt.
 \item
-Berechnung $\operatorname{Spur}\transpose{E_i}E_j=0$ für ein Paar $i\ne j$ ({\bf O})
+Berechnung $\operatorname{tr}\transpose{E_i}E_j=0$ für ein Paar $i\ne j$ ({\bf O})
 1 Punkt,
 Berechnung der Norm 
-$\operatorname{Spur}\transpose{E_i}E_i=1$ für ein $i$ ({\bf N}) 2 Punkte.
+$\operatorname{tr}\transpose{E_i}E_i=1$ für ein $i$ ({\bf N}) 2 Punkte.
 \end{teilaufgaben}
 \end{bewertung}
